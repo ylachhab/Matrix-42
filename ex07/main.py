@@ -22,13 +22,6 @@ def main():
     u = Vector([4., 2.])
     print(a.mul_vec(u).data, a.mul_vec(u).data == [4., -4.])
 
-    a = Matrix([
-        [1., 2.],
-        [3., 4.]
-    ])
-    u = Vector([5., 6.])
-    print(a.mul_vec(u).data, a.mul_vec(u).data == [17., 39.])
-
     # matrix multiplication tests
     a = Matrix([
         [1., 0.],

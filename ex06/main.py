@@ -11,6 +11,9 @@ def main():
     u = Vector([4., 2., -3.])
     v = Vector([-2., -5., 16.])
     print(cross_product(u, v).data, cross_product(u, v).data == [17., -58., -16.])    
+    u = Vector([0., 0., 0.])
+    v = Vector([0., 0., 0.])
+    print(cross_product(u, v).data, cross_product(u, v).data == [0., 0., 0.])    
 
 if __name__ == "__main__":
     main()
