@@ -25,6 +25,19 @@ def main():
     ])
     print(u.trace(), u.trace() == 15.)
 
+    u = Matrix([
+        [0., 0.],
+        [0., 0.],
+    ])
+    print(u.trace(), u.trace() == 0.)
+    
+    u = Matrix([
+        [1., 0., 0.],
+        [0., 1., 0.],
+        [0., 0., 1.]
+    ])
+    print(u.trace(), u.trace() == 3.)
+
 
 if __name__ == "__main__":
     main()
