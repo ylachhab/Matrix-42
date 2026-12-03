@@ -25,6 +25,12 @@ def main():
     [28., -4., 17., 1.],
     ])
     print(u.determinant(), u.determinant() == 1032)
+    u = Matrix([
+    [1., 0., 0.],
+    [0., 1., 0.],
+    [0., 0., 1.],
+    ])
+    print(u.determinant(), u.determinant() == 1.0)
 
 
 if __name__ == "__main__":
