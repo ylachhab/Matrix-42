@@ -234,7 +234,7 @@ class Matrix[K: Field]:
             "larger than 4x4"
         )
 
-    # Exercise 12
+    # Exercise 12 [A | I] = [I | A^-1]
     def inverse(self) -> "Matrix[K]":
         rows, cols = self.shape()
 

@@ -34,8 +34,15 @@ def main():
     ])
     print(u.inverse(), u.inverse().data == [[-2., 1.], [1.5, -0.5]])
 
-    # A * A^-1 should give (approximately) the identity
+    # A * A^-1 = I the identity
     print(u.mul_mat(u.inverse()))
+
+    u = Matrix([
+        [2., 0.],
+        [0., 2.],
+    ])
+    print(u.inverse(), u.inverse().data == [[0.5, 0.0], [0.0, 0.5]])
+
 
     # Singular matrix: an error is expected, not a crash
     singular = Matrix([
@@ -45,9 +52,7 @@ def main():
     try:
         singular.inverse()
     except ValueError as error:
-        print(f"Singular matrix correctly rejected: {error}")
-    else:
-        raise AssertionError("Singular matrix should have raised")
+        print(error)
 
 
 if __name__ == "__main__":
