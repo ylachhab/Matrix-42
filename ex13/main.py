@@ -20,6 +20,16 @@ def main():
     [21., 18., 7.],
     ])
     print(u.rank(), u.rank() == 3)
+    u = Matrix([
+    [0., 0.],
+    [0., 0.],
+    ])
+    print(u.rank(), u.rank() == 0)
+    u = Matrix([
+    [-7., 5.],
+    [4., 6.],
+    ])
+    print(u.rank(), u.rank() == 2)
 
 if __name__ == "__main__":
     main()
